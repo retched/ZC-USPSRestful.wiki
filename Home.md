@@ -13,7 +13,9 @@ This module is provided since the WebTools API from USPS will eventually be [dep
 - ZenCart Plugin Database: [Plugin Listing](https://www.zen-cart.com/downloads.php?do=file&id=2395)
 - GitHub Repository: [Release Pages](https://github.com/retched/ZC-USPSRestful/releases)
 
-## Latest Version: 0.2.0, released January 17, 2025
+## Latest Version
+
+Version 0.2.0, released January 17, 2025
 
 ## Getting started
 

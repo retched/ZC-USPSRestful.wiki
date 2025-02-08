@@ -1,1 +1,0 @@
-Enable USPS Shipping

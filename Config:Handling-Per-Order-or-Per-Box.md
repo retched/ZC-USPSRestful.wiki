@@ -1,1 +1,0 @@
-Handling Per Order or Per Box

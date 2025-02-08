@@ -1,1 +1,0 @@
-API Consumer Key and Secret

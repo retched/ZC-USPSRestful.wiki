@@ -4,7 +4,7 @@ There are 26 total configurations that are available for the USPS Restful Module
 
 ## List of Potential Configurations
 
-* [[Configuration/Enable USPS Shipping|Enable USPS Shipping]]
+* [[Enable USPS Shipping|Configuration/Enable USPS Shipping]]
 * [[Configuration/Full Name or Short Name|Full Name or Short Name]]
 * [[Configuration/API Consumer Key and Secret|API Consumer Key and Secret]]
 * [[Configuration/Quote Sort Order|Quote Sort Order]]

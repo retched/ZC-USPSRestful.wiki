@@ -1,5 +1,3 @@
-# Getting started
-
 The module is released in two forms.
 
 _Encapsulated_ or _EPS_ refers to the version of the module that will be dropped in and installed to the ZenCart `zc_plugins` directory. As this is a "catalog-side" module, this will only work with ZenCart's 1.5.8, 2.x, and all newer versions.

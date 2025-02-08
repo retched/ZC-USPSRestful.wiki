@@ -13,8 +13,8 @@ This module is provided since the WebTools API from USPS will eventually be [dep
 - ZenCart Plugin Database: [Plugin Listing](https://www.zen-cart.com/downloads.php?do=file&id=2395)
 - GitHub Repository: [Release Pages](https://github.com/retched/ZC-USPSRestful/releases)
 
+## Latest Version: 0.2.0, released January 17, 2025
+
 ## Getting started
 
-If you are using the Encapsulated module, meaning you downloaded the zip file and unzipped it to the `zc_plugins` directory, you must activate it in the **Plugin Manager**. To do this, simply visit the Plugin Manager, find the row for the USPS Restful module, and install it.
-
-If you are using the non-encapsulated version, simply unzip the zip folder into your installation directory as directed in the readme.
+After downloading the ZIP file from one of the two repositories above, you can place it into the necessary directories and instructed in the file's `README.md` file. Further instructions can be found within the [Getting Started](https://github.com/retched/ZC-USPSRestful/wiki/Getting%20Started) page.

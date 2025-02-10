@@ -25,10 +25,11 @@ After installing the files, you are ready to begin setting up the module. To sta
 
 1. Visit the [USPS Developers Center](https://developers.usps.com/) and log in. (Make a **Business Account** if you have not already done so.)
 2. Once logged in, visit the "Apps" tab at the top of the screen.
-3. Create an app by clicking on the "Add App" button.
-   - The name of the app can be whatever you'd like, but it's recommended that you name it after your site to keep track. (If you're installing this on behalf of someone else, put the client's storefront name.)
-   - You do not need a callback URL.
-   - Be sure to request "Public Access I"
+3. Create an app by clicking on the "Add App" button.  
+    * The name of the app can be whatever you'd like, but it's recommended that you name it after your site to keep track. (If you're installing this on behalf of someone else, put the client's storefront name.)
+    * You do not need a callback URL.
+    * Be sure to request "Public Access I"
+
 4. On the next screen, find the "App" you just created credentials for and click its name.
 5. Here you will see the Consumer Key and Secrets, obfuscated. You will need each of these for the module. Click on the clipboard icon to copy that value to your clipboard or click the eye icon to display the unobfuscated value.
 6. Copy your Consumer Key and visit the [Business Customer Onboarding Portal](https://cop.usps.com/navigator?wf=apisonboarding&callback=https:%2F%2Fdevelopers.usps.com) and paste the Consumer Key from the App you just made or the app that you will be using and paste it there. (This will activate that API Credential with any kind of special discounted rates that are to be applied.)

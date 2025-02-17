@@ -58,9 +58,13 @@ There are 26 total configurations that are available for the USPS Restful Module
 * *Typical Package Dimmensions (Domestic and International)*  
   Config Key: `MODULE_SHIPPING_USPSR_DIMMENSIONS` (yes, it's only one key)  
   This value holds the length, width, and height measurements of your average packages. This does not have to match the ACTUAL size of your order. You could send out packages of various sizes, that's fine. This is generally the middle size of your packages. You're using this build a quote. There is one set of measurements available for Domestic and International shipments.  
+  
+  *NOTE*: If you EVER change the shipping measurements of your cart, you MUST come back here and change these values. It will not be done automatically.
 * *Shipping Methods*  
   Config Key: `MODULE_SHIPPING_USPSR_TYPES`  
-  This is an array of all the shipping methods that you wish to offer to the customer while using USPS. You can also set a minimum and maximum weight that determines whether or not to show the rate to the customer if the shopping cart's total weight (items + tare) is within the given limits. Additionally, you can give each method a separate handling surcharge.
+  This is an array of all the shipping methods that you wish to offer to the customer while using USPS. You can also set a minimum and maximum weight that determines whether or not to show the rate to the customer if the shopping cart's total weight (items + tare) is within the given limits. Additionally, you can give each method a separate handling surcharge.  
+  
+  *NOTE*: If you EVER change the shipping measurements of your cart, you MUST come back here and change these values. It will not be done automatically.
 * *Categories to Exclude for Media Mail*  
   Config Key: `MODULE_SHIPPING_USPSR_MEDIA_MAIL_EXCLUDE`  
   This is a comma-separated array of category IDs that should not be allowed to ship under Media Mail. If an item is a part of one of these categories, then Media Mail should NOT be offered.

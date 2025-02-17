@@ -42,7 +42,7 @@ There are 26 total configurations that are available for the USPS Restful Module
   Config Key: `MODULE_SHIPPING_USPSR_ZONE`  
   To where should this shipping module be offered? For example, if you list United States, only delivery addresses going to the United States will be displayed quotes.
 * *Packaging Class - Media Mail*  
-  Config Key: `MODULE_SHIPPING_USPSR_PROCESSING_CLASS`  
+  Config Key: `MODULE_SHIPPING_USPSR_PROCESSING_CLASS` (originally),  `MODULE_SHIPPING_USPSR_MEDIA_CLASS` (currently)
   "Machinable" means a mail piece designed and sized to be processed by automated postal equipment. Typically this is rigid mail, that fits a certain shape and is within a certain weight (no more than 25 pounds for Media Mail). If your normal packages are within these guidelines, set this flag to "Machinable". Otherwise, set this to "Nonstandard". (If your customer order's total weight or package size falls outside this limit, regardless of the setting, the module will set the package to "Nonstandard".)
 * *Packaging Class - Dimensional Pricing*  
   Config Key: `MODULE_SHIPPING_USPSR_DIMENSIONAL_CLASS`  

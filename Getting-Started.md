@@ -17,9 +17,13 @@ If you are using the Encapsulated module, meaning you downloaded the zip file an
 
 If you are using the non-encapsulated module, proceed with the rest of the directions.
 
+### Note for ZenCart 1.5.8 and older users
+
+If your site measures everything in inches and pounds (aka "imperial" units), you are good to go as is. However, if your site measures in either centimeters or kilograms, you **MUST** make a file change on the main uspsr.php file around lines 48 and 55. Be sure to read the instructions in the file before making the change. This is to ensure that your site dispatches the correct units to the USPS API system. (The module will convert everything to pounds and inches as necessary.)
+
 ## Installing
 
-After installing the files, you are ready to begin setting up the module. To start you need to obtain API credentials.
+Before you begin configuring the module, you will need USPS API credentials. (**NOTE:** You **CANNOT** use the WebTools API nor your USPS\.com Account username and password.  You MUST obtain API credentials before proceeding.)
 
 ### Obtaining credentials from USPS
 
@@ -38,11 +42,11 @@ After installing the files, you are ready to begin setting up the module. To sta
 
 With your app created in the developer's dashboard of USPS\.com, you are now ready to begin setting up the module. You can find the module in the ZenCart Admin area under **Modules > Shipping**. Find the line that reads "United States Postal Service (RESTful)" and then "Install Module".
 
-At this point, you can begin configuring the USPS Module to your needs. **Be sure to insert your API Credentials where prompted on the next screen.**
+At this point, you can configure the USPS Module to your needs. **Be sure to insert your API Credentials where prompted on the next screen.**
 
-Additionally, make sure that your ZenCart Configuration under Configuration > Shipping/Packaging. Namely, the "Postal Code" configuration where your packages are being shipped from. This must be a United States ZIP code (five-digit version).
+Make sure that your ZenCart Configuration has a valid configuration under **Configuration > Shipping/Packaging**. Namely, the "Postal Code" configuration where your packages are being shipped from as well as your measurement standard. (If you're running a ZenCart older than 2.0.0, be sure to read the point above about editing the module file.
 
-Be sure to select the services that you wish to offer during the quote. For a more comprehensive guide, be sure to read "[[Configurations Explained]]".
+After that, be sure to select the services that you wish to offer during the quote. For a more comprehensive guide, be sure to read "[[Configurations Explained]]".
 
 ## Updating
 

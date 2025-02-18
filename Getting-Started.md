@@ -12,7 +12,7 @@ To start using this module you will need a USPS\.com Online Account (Business Ac
 
 If you are using the Encapsulated module, meaning you downloaded the zip file and unzipped it to the `zc_plugins` directory, you must activate it in the **Plugin Manager**. To do this, simply visit the **Plugin Manager**, find the row for the USPS Restful module, and install it.
 
-If you are using the non-encapsulated module, proceed with the rest of the directions.
+If you are using the non-encapsulated module, upload the contents of the `catalog` directory to the root directory of your ZenCart installation. **NOTE**: Make sure to rename the `admin` folder to match the admin folder of your ZenCart installation.
 
 ### Note for ZenCart 1.5.8 and older users
 

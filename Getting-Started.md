@@ -6,10 +6,7 @@ _Non-encapsulated_ or _noEPS_ refers to the version of the module that operates 
 
 ## Requirements
 
-To start using this module you will need the following:
-
-- ZenCart 1.5.8, ZenCart 2.0.x, ZenCart 2.1.x installed
-- A USPS\.com Online Account (Business Account preferred)
+To start using this module you will need a USPS\.com Online Account (Business Account preferred) and a ZenCart installation running at least ZenCart 1.5 or ZenCart 2.x.
 
 ## Overview
 

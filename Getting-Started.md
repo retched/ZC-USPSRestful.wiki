@@ -53,13 +53,14 @@ From time to time an update is released to the public that aims to resolve issue
 
 To update the encapsulated version for the module, simply extract the new version into the `zc_plugins` directory. After you're done, log in to the Admin area and visit the Plugin Manager. Click the row for USPSRestful and you will be notified there is an Upgrade available. Simply click that button and you're all done. (You don't have to do anything to your existing plugin settings, it will be retained.)
 
-### Non-Encapsulated Version
-
-The process is a bit more involved.
+### Non-Encapsulated Version (v1.0.0 and before)
 
 0. **BACK UP YOUR CONFIGURATION!!** You will need to write down all of your settings. (You can copy the text on the module info page. You will need recopy the API credentials.)
 1. Remove the old module by clicking the "Remove Module" button on the module line.
 2. When you're done, if you haven't already installed the new version, do so now by copying the files according to the instructions above.
-3. When done with the copying, reinstall the module and reset the configuration to your liking.
+3. When done with the copying, you can go ahead and reinstall the module and reset the configuration to your liking.
 
-_This process will be changed in a future update._
+### Non-Encapsulated Version (v1.1.0+)
+
+You can drop the new files into the appropriate directories and the module will handle the rest.
+

@@ -15,7 +15,7 @@ This module is provided since the WebTools API from USPS will eventually be [dep
 
 ## Latest Version
 
-Version 1.1.2, released March 7, 2025
+Version 1.2.1, released March 15, 2025
 
 ## Getting started
 

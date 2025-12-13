@@ -12,7 +12,7 @@ Where the variables are:
   $M_{Services}$ : represents the charges for any service attached to that method (Certified Mail, Sunday delivery, etc.)
 - $N_{Boxes}$ represents the number of boxes of an order (as determined by ZenCart)
 - $O_{Handling}$ represents the handling fee as configured overall.
-- $(N_{Boxes}||1)$ represents either the number of boxes or 1 (for the whole order). This is represented by the prompt for `Handling Per Order or Per Box`
+- $(N_{Boxes} | 1)$ represents either the number of boxes or 1 (for the whole order). This is represented by the prompt for `Handling Per Order or Per Box`.
 
 For example, let's make a quote for a 2 "box" order with a calculated rate for USPS Ground Advantage being $8.00. Because ZenCart calculated two boxes, we multiply all the calculations for this method by two.
 

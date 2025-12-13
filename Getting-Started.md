@@ -37,7 +37,7 @@ Before you begin configuring the module, you will need USPS API credentials. (**
 4. Create an app by clicking on the "Developer Apps" tab on the next "USPS Developer Portal" page then finally click the "Add App" button.  
     - The name of the app can be whatever you'd like, but it's recommended that you name it after your site to keep track. (If you're installing this on behalf of someone else, put the client's storefront name.)
     - You do not need a callback URL for this module, it's not in use.
-    - Be sure to request "`Public Access I`". **NOTE:** This API has a SMALL quota of requests, 60 per hour, and may be too small for some. If you end up getting error messages like `429 - Too many requests`, this is why. All this means is that you must [[Requesting a higher quota threshold|request to have a higher quota rate]].
+    - Be sure to request "`Public Access I`". **NOTE:** This API has a SMALL quota of requests, 60 per hour, and may be too small for some. If you end up getting error messages like `429 - Too many requests`, this is why. All this means is that you must [[request to have a higher quota rate|Requesting a higher quota threshold]].
 5. If all went well, you will see that a set of API credentials have been created for you. On this page take down your Consumer Key and Secret. (Be careful with these and treat them like a password.) Copy these somewhere by clicking the clipboard and pasting it into a separate file.
 6. At this point, begin activating your module per the instructions below.
 
@@ -47,17 +47,17 @@ With your app credentials created in the developer's dashboard of USPS\.com COP,
 
 At this point, you can configure the USPS Module to your needs. **Be sure to insert your API credentials where prompted on the next screen.**
 
-Make sure that your ZenCart Configuration has a valid configuration under **Configuration > Shipping/Packaging**. Namely, the "Postal Code" configuration where your packages are being shipped from as well as your measurement standard. (If you're running a ZenCart older than 2.0.0, be sure to read the point above about editing the module file.)
+Make sure that your ZenCart Configuration has a valid configuration under **Configuration > Shipping/Packaging**. Namely, the "Postal Code" configuration, where your packages are being shipped from, as well as your measurement standard. (If you're running a ZenCart older than 2.0.0, be sure to read the point above about editing the module file.)
 
 After that, be sure to select the services that you wish to offer during the quote. For a more comprehensive guide, be sure to read "[[Configurations Explained]]".
 
 ## Updating
 
-From time to time an update is released to the public that aims to resolve issues found within the code of the module. While releases will always be posted to the ZenCart Plugins Database, they will also be published on the GitHub repository Releases page. Updating the module is relatively straightforward.
+From time to time, an update is released to the public that aims to resolve issues found within the code of the module. While releases will always be posted to the ZenCart Plugins Database, they will also be published on the GitHub repository Releases page. Updating the module is relatively straightforward.
 
 ### Updating the Encapsulated Version
 
-To update the encapsulated version for the module, simply extract the new version into the `zc_plugins` directory. After you're done, log in to the Admin area and visit the Plugin Manager. Click the row for USPSRestful and you will be notified there is an Upgrade available. Simply click that button and you're all done. (You don't have to do anything to your existing plugin settings, it will be retained.)
+To update the encapsulated version for the module, simply extract the new version into the `zc_plugins` directory. After you're done, log in to the Admin area and visit the Plugin Manager. Click the row for USPSRestful, and you will be notified that there is an Upgrade available. Simply click that button and you're all done. (You don't have to do anything to your existing plugin settings; it will be retained.)
 
 ### Updating the Non-Encapsulated Version (v1.0.0 and before)
 

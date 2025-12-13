@@ -6,13 +6,17 @@ _Non-encapsulated_ or _noEPS_ refers to the version of the module that operates 
 
 ## Requirements
 
-To start using this module you will need a USPS\.com Online Account (Business Account preferred) and a ZenCart installation running at least ZenCart 1.5 or ZenCart 2.x.
+To start using this module you will need a USPS\.com Online Account (Business Account preferred) and a ZenCart installation running at least ZenCart 1.5 or ZenCart 2.x. (There is a module being developed to work with older versions of ZenCart, but the main repos main goal is to handle newer versions of ZenCart.)
 
 ## Overview
 
-If you are using the Encapsulated module, meaning you downloaded the zip file and unzipped it to the `zc_plugins` directory, you must activate it in the **Plugin Manager**. To do this, simply visit the **Plugin Manager**, find the row for the USPS Restful module, and install it.
+If you want to use the module as an **Encapsulated** module, meaning you want to handle upgrades via the admin area "Plugins Manager", downloaded the zip file and extract only the contents of the `zc_plugins` directory. You must then activate the module in the **Plugin Manager**. To do this, simply visit the **Plugin Manager**, find the row for the USPS Restful module, and install it by following the prompts.
 
-If you are using the non-encapsulated module, upload the contents of the `catalog` directory to the root directory of your ZenCart installation. **NOTE**: Make sure to rename the `admin` folder to match the admin folder of your ZenCart installation.
+If you want to use the module as a **Non-Encapsulated** module, upload the contents of the `admin` and `includes` directory to the matching directories of your ZenCart installation. **NOTE**: Make sure to rename the `admin` folder to match the admin folder of your ZenCart installation. Going forward, to upgrade the module, unzip future editions into the same directories and overwrite all contents there.
+
+### Take caution when copying folders!
+
+**_Please take caution and do NOT unzip the entire folder into your ZenCart installation directory!_** Doing this will confuse your ZenCart installation! You must either install the module in it's encapsulated form or its unencapsulated form.
 
 ### Note for ZenCart 1.5.8 and older users
 
@@ -20,28 +24,30 @@ If your site measures everything in inches and pounds (aka "imperial" units), yo
 
 ## Installing
 
-Before you begin configuring the module, you will need USPS API credentials. (**NOTE:** You **CANNOT** use the WebTools API nor your USPS\.com Account username and password.  You MUST obtain API credentials before proceeding.)
+Before you begin configuring the module, you will need USPS API credentials. (**NOTE:** You **CANNOT** use the WebTools API nor your USPS\.com Account username and password.  You must obtain API credentials before proceeding.)
 
-### Obtaining credentials from USPS
+### NEW! Obtaining credentials from USPS
 
-1. Visit the [USPS Developers Center](https://developers.usps.com/) and log in. (Make a **Business Account** if you have not already done so.)
-2. Once logged in, visit the "Apps" tab at the top of the screen.
-3. Create an app by clicking on the "Add App" button.  
-    * The name of the app can be whatever you'd like, but it's recommended that you name it after your site to keep track. (If you're installing this on behalf of someone else, put the client's storefront name.)
-    * You do not need a callback URL.
-    * Be sure to request "Public Access I"
+(This process has changed since this document has been created. If you already have your working API credentials, continue using those. **Do not delete your already existing API credentials!**)
 
-4. On the next screen, find the "App" you just created credentials for and click its name.
-5. Here you will see the Consumer Key and Secrets, obfuscated. You will need each of these for the module. Click on the clipboard icon to copy that value to your clipboard or click the eye icon to display the unobfuscated value.
-6. Copy your Consumer Key and visit the [Business Customer Onboarding Portal](https://cop.usps.com/navigator?wf=apisonboarding&callback=https:%2F%2Fdevelopers.usps.com) and paste the Consumer Key from the App you just made or the app that you will be using and paste it there. (This will activate that API Credential with any kind of special discounted rates that are to be applied.)
+1. Visit the [USPS Customer Onboarding Portal (COP)](https://cop.usps.com/cop-navigator?wf=API&showCC=false) and log in. (Make a **Business Account** if you have not already done so.)
+   - This process is relatively straightforward. If you are making an account for the first time, be sure to note your **CRID or Company Record Identifier** and **Mailer ID (MID)** on the confirmation screen after your account's creation. (It will also be sent to your via email as confirmation. DO NOT DELETE YOUR EMAIL.) You will need these numbers later in case you need to contact the USPS API Support Team. *(Yes, you DO need to enroll in a Payment Account but it will not be used in this module.)*
+2. Once logged in, find the "*Enroll in SHIP/USPS API*" button on the following screen.
+3. Then click the "Ship with APIs" button on the "Let's Get Started!".
+4. Create an app by clicking on the "Developer Apps" tab on the next "USPS Developer Portal" page then finally click the "Add App" button.  
+    - The name of the app can be whatever you'd like, but it's recommended that you name it after your site to keep track. (If you're installing this on behalf of someone else, put the client's storefront name.)
+    - You do not need a callback URL for this module, it's not in use.
+    - Be sure to request "`Public Access I`". **NOTE:** This API has a SMALL quota of requests, 60 per hour, and may be too small for some. If you end up getting error messages like `429 - Too many requests`, this is why. All this means is that you must [[Requesting a higher quota threshold|request to have a higher quota rate]].
+5. If all went well, you will see that a set of API credentials have been created for you. On this page take down your Consumer Key and Secret. (Be careful with these and treat them like a password.) Copy these somewhere by clicking the clipboard and pasting it into a separate file.
+6. At this point, begin activating your module per the instructions below.
 
 ### Activating the module to ZenCart
 
-With your app created in the developer's dashboard of USPS\.com, you are now ready to begin setting up the module. You can find the module in the ZenCart Admin area under **Modules > Shipping**. Find the line that reads "United States Postal Service (RESTful)" and then "Install Module".
+With your app credentials created in the developer's dashboard of USPS\.com COP, you are now ready to begin setting up the module. You can find the module in the ZenCart Admin area under **Modules > Shipping**. Find the line that reads "United States Postal Service (RESTful)" and then "Install Module".
 
-At this point, you can configure the USPS Module to your needs. **Be sure to insert your API Credentials where prompted on the next screen.**
+At this point, you can configure the USPS Module to your needs. **Be sure to insert your API credentials where prompted on the next screen.**
 
-Make sure that your ZenCart Configuration has a valid configuration under **Configuration > Shipping/Packaging**. Namely, the "Postal Code" configuration where your packages are being shipped from as well as your measurement standard. (If you're running a ZenCart older than 2.0.0, be sure to read the point above about editing the module file.
+Make sure that your ZenCart Configuration has a valid configuration under **Configuration > Shipping/Packaging**. Namely, the "Postal Code" configuration where your packages are being shipped from as well as your measurement standard. (If you're running a ZenCart older than 2.0.0, be sure to read the point above about editing the module file.)
 
 After that, be sure to select the services that you wish to offer during the quote. For a more comprehensive guide, be sure to read "[[Configurations Explained]]".
 
@@ -49,18 +55,10 @@ After that, be sure to select the services that you wish to offer during the quo
 
 From time to time an update is released to the public that aims to resolve issues found within the code of the module. While releases will always be posted to the ZenCart Plugins Database, they will also be published on the GitHub repository Releases page. Updating the module is relatively straightforward.
 
-### Encapsulated Version
+### Updating the Encapsulated Version
 
 To update the encapsulated version for the module, simply extract the new version into the `zc_plugins` directory. After you're done, log in to the Admin area and visit the Plugin Manager. Click the row for USPSRestful and you will be notified there is an Upgrade available. Simply click that button and you're all done. (You don't have to do anything to your existing plugin settings, it will be retained.)
 
-### Non-Encapsulated Version (v1.0.0 and before)
+### Updating the Non-Encapsulated Version (v1.0.0 and before)
 
-0. **BACK UP YOUR CONFIGURATION!!** You will need to write down all of your settings. (You can copy the text on the module info page. You will need recopy the API credentials.)
-1. Remove the old module by clicking the "Remove Module" button on the module line.
-2. When you're done, if you haven't already installed the new version, do so now by copying the files according to the instructions above.
-3. When done with the copying, you can go ahead and reinstall the module and reset the configuration to your liking.
-
-### Non-Encapsulated Version (v1.1.0+)
-
-You can drop the new files into the appropriate directories and the module will handle the rest.
-
+**BACK UP YOUR CONFIGURATION FIRST!!** To update the non-encapsulated version, copy the same files you would as if you're installing it the first time and overwrite all the files. If you made the change about which system of measurements you'll be using, you'll have to redo that same change.

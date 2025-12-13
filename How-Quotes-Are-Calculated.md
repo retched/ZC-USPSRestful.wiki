@@ -2,7 +2,7 @@ The math of how the module computes the final price of a particular shipping met
 
 (Sorry for the math flashbacks)
 
-$((M_{Quote} + M_{Handling} + M_{Services}) \times N_{Boxes}) + (O_{Handling} \times (N_{Boxes} | 1))$
+$((M_{Quote} + M_{Handling} + M_{Services}) \times N_{Boxes}) + (O_{Handling} \times (N_{Boxes} | 1)$
 
 Where the variables are:
 
@@ -20,7 +20,7 @@ For example, let's make a quote for a 2 "box" order with a calculated rate for U
 Overall Handling Fee set to $3 Domestic, $0 International and being applied on a _per order_ basis. (This option will likely be renamed to surcharge in a future update.)
 
 
-<img width="469" height="96" alt="image" src="https://github.com/user-attachments/assets/08afdd34-8878-4b36-8bf6-ac3a0b709553" /><br>
+<img width="464" height="92" alt="image" src="https://github.com/user-attachments/assets/795188a0-d329-4ea1-9f97-532062b8979e" /><br>
 Focusing on Ground Advantage for this, it has a $2.00 handling surcharge for that method.
 
 <img width="458" height="145" alt="image" src="https://github.com/user-attachments/assets/52329877-717a-4a76-b6f4-bda553d8fdb3" /><br>

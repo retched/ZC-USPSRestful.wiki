@@ -1,6 +1,6 @@
 The math of how the module computes the final price of a particular shipping method from USPS can be expressed in the following function: (Sorry for the math flashbacks)
 
-$((M_{Quote} + M_{Handling} + M_{Services}) \times N_{Boxes}) + (O_{Handling} \times (N_{Boxes} | 1)$
+$((M_{Quote} + M_{Handling} + M_{Services}) \times N_{Boxes}) + (O_{Handling} \times (N_{Boxes} | 1))$
 
 Where the variables are:
 

@@ -23,7 +23,7 @@ This process involves you sending in a service ticket to the [Email Us](https://
 
 They will follow up with you in a few days with some follow-up questions. Some of the follow-up questions may be:
 
-> What APIs are you requesting access to/a quota increase for?  Domestic Prices, International Prices, Service Standards, and International Service Standards.
+> What APIs are you requesting access to/a quota increase for?  Domestic Prices, International Prices, Service Standards, and International Service Standards.  
 > What is your legacy USPS Web Tools UserID (if you have one)?  
 > What is your consumer key?  
 > What is your CRID (if you have one)?  

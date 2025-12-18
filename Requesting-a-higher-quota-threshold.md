@@ -23,7 +23,7 @@ This process involves you sending in a service ticket to the [Email Us](https://
 
 They will follow up with you in a few days with some follow-up questions. Some of the follow-up questions may be:
 
-> What APIs are you requesting access to/a quota increase for?  
+> What APIs are you requesting access to/a quota increase for?  Domestic Prices, International Prices, Service Standards, and International Service Standards.
 > What is your legacy USPS Web Tools UserID (if you have one)?  
 > What is your consumer key?  
 > What is your CRID (if you have one)?  
@@ -34,4 +34,4 @@ They will follow up with you in a few days with some follow-up questions. Some o
 > How would access to the APIs enhance your shipping process today?  
 > Please provide a list of at least 20 recent example tracking numbers for which you would like to use the API.  
 
-Be honest with your answers. Estimate where you can and if you don't have tracking numbers (which you might not), don't worry about it.
+Be honest with your answers. Estimate where you can and if you don't have tracking numbers (which you might not), don't worry about it. I have provided the first answer because the module does need those four API paths.

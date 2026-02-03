@@ -1,6 +1,6 @@
 The module is released in two forms.
 
-_Encapsulated_ or _EPS_ refers to the module version that will be dropped in and installed in the ZenCart `zc_plugins` directory. This module will then be managed by ZenCart's Plugin manager. As this module is a "catalog-side" module, and not an "admin-side" one, this will only work with ZenCart versions 2.x and newer. (For ZenCart 2.0.0 and ZenCart 2.0.1, you need to [make some file changes](https://gist.github.com/lat9/9deb64d3325081d18bb0db5534bcf142) for it to work right.)
+_Encapsulated_ or _EPS_ refers to the module version that will be dropped in and installed in the ZenCart `zc_plugins` directory. ZenCart's Plugin manager will then manage this module's versioning going forward. As this module is a "catalog-side" module, and not an "admin-side" one, this will only work with ZenCart versions 2.x and newer. (For ZenCart 2.0.0 and ZenCart 2.0.1, you need to [make some file changes](https://gist.github.com/lat9/9deb64d3325081d18bb0db5534bcf142) for it to work right.)
 
 _Non-encapsulated_ or _noEPS_ refers to the version of the module that operates in the main directory of the cart installation. (This means you extract the contents of the Zip file and upload the `admin` and `includes` directories to your ZenCart. **DO NOT upload `zc_upload`.**) This version has the most backward compatibility, but cannot guarantee compatibility past ZenCart version 1.5.7 and PHP 7.x.
 

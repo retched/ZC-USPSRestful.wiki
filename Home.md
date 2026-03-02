@@ -6,7 +6,7 @@ This wiki is dedicated to the ZenCart Module, USPS RESTful (USPSr). USPSr is a s
 
 This module is different from the original USPS module in that in order to authenticate in, you must have a [USPS.com account](https://reg.usps.com/entreg/RegistrationAction_input) to sign up for the OAuth API. While a personal account will work, it's strongly recommended that you make a separate account for your business. (Your WebTools Username and Password will **NOT** work with this module.)
 
-This module is provided since the WebTools API from USPS will eventually be [shut down](https://www.usps.com/business/web-tools-apis/).  At the current time, you can continue to use the WebTools module if that still works for you but do note that WebTools will be shut down on January 25, 2026.
+This module replaces the WebTools API from USPS as that has been [shut down](https://www.usps.com/business/web-tools-apis/) since January 25, 2026.  
 
 ## Downloads
 
@@ -15,7 +15,7 @@ This module is provided since the WebTools API from USPS will eventually be [shu
 
 ## Latest Version
 
-Version 1.6.2, released December 19, 2025
+Version 1.8.4, released February 24, 2025
 
 ## Getting started
 

@@ -3,8 +3,10 @@ The USPS API defaults you to making no more than 60 requests per hour using the 
 This process involves you sending in a service ticket to the [Email Us](https://emailus.usps.com/s/web-tools-inquiry) page on the USPS Website. From there, you'll be make a request with the following details:
 
 - Provide your username to USPS.com (this is your REGULAR username, not the API credential)
-- Choose "Price Calculator APIs" and "Error Messages"
-- The date, or close approximation, of when the error message was discovered.
+- Choose the following options:
+    - "Can you tell us more about your API issue?" Choose "API Issue/Error"
+    - "Please provide some additional details" Choose "429 - Quota"
+    - The date, or close approximation, of when the error message was discovered.
 - For "Additional information" provide them this:  
   ```
   * Your Name
@@ -19,9 +21,13 @@ This process involves you sending in a service ticket to the [Email Us](https://
   * Country
   * ZIP Code
   ```
-  **Do not** include your Consumer Secret (client_secret).
+  **Do not** include your Consumer Secret (`client_secret`).
+- Continue on to the next page and provide your contact information (preferably matching the details of the USPS account). 
+- Review and confirm your submission in the following steps.
 
 They will follow up with you in a few days with some follow-up questions.
+
+----
 
 Here is what that message looks like:
 
@@ -52,4 +58,4 @@ Here is what that message looks like:
 > (Required for Shipping Suite) Enterprise Payment Account (EPS) #:  
 > What software or plugin are you using to access the APIs (or a homegrown solution)? ZenCart USPS Shipping (RESTful) (<https://www.zen-cart.com/downloads.php?do=file&id=2395>)  
 
-Be honest with your answers. Estimate where you can and if you don't have tracking numbers (which you might not), don't worry about it. I have provided the answer to the question about API Prdouct because the module does need only this API product (it does not need Shipping Suite).
+When replying, be honest with your answers. Estimate where you can and as needed. If you happen to have your old WebTools UserID, GREAT. If not put n/a. I have provided the answer to the question about API Product because the module does only this API product (it does not need Shipping Suite) as well as what software or plugin you're using.

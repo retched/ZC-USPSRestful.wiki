@@ -1,4 +1,4 @@
-As mentioned, the USPS defaults you to making no more than 60 requests per hour using the basic API credentials that you have created. If you noticed that you are getting `429 - Too many requests` errors, you must request a higher threshold to overcome this.
+The USPS API defaults you to making no more than 60 requests per hour using the basic API credentials ("Public Support I" or "Public Support") that you have created. If you noticed that you are getting `429 - Too many requests` errors, you must request a higher threshold to overcome this.
 
 This process involves you sending in a service ticket to the [Email Us](https://emailus.usps.com/s/web-tools-inquiry) page on the USPS Website. From there, you'll be make a request with the following details:
 
@@ -21,17 +21,35 @@ This process involves you sending in a service ticket to the [Email Us](https://
   ```
   **Do not** include your Consumer Secret (client_secret).
 
-They will follow up with you in a few days with some follow-up questions. Some of the follow-up questions may be:
+They will follow up with you in a few days with some follow-up questions.
 
-> What APIs are you requesting access to/a quota increase for?  Domestic Prices, International Prices, Service Standards, and International Service Standards.  
-> What is your legacy USPS Web Tools UserID (if you have one)?  
-> What is your consumer key?  
-> What is your CRID (if you have one)?  
-> What is your estimated maximum daily API request volume at peak?  
-> If you are not developing your own solution, what 3rd party software/plugin are you using to access our APIs?  
-> Are you accessing the APIs on behalf of your own merchandise shipments? 
-> How are you generating your shipping labels today?  
-> How would access to the APIs enhance your shipping process today?  
-> Please provide a list of at least 20 recent example tracking numbers for which you would like to use the API.  
+Here is what that message looks like:
 
-Be honest with your answers. Estimate where you can and if you don't have tracking numbers (which you might not), don't worry about it. I have provided the first answer because the module does need those four API paths.
+> The different API products are Public Access and Shipping Suite.  
+>   
+> Public Access includes OAuth, Address, Service Standards, Domestic Prices, International Prices, Shipping Options, >   Locations, Tracking  
+> Shipping Suite includes Public Access, + Labels, +Payments, +Carrier Pickup, +SCAN Form, +Containers  
+>   
+> The entire API Catalog & Documentation can be found on the Developers Portal here: https://developers.usps.com/apis  
+>   
+> Please provide the following information along with the API Product you would like.  
+>   
+>   
+> Your Name:  
+> Company Name:  
+> Company Address:  
+> Company Contact Phone #:  
+> API Product Requested: **Public Support**   
+> USPS.com Business (or BCG) Username:  
+> Legacy or WebTools UserId (if unknown put n/a)  
+> Developers Portal App Name:  
+> Consumer Key (Client ID):  
+> What product is listed in your App?  
+> Approximate API calls per day?  
+> Customer Registration ID (CRID):  
+> Mailer ID (MID):  
+> What is your USPS Contract number if you have one (otherwise N/A)?  
+> (Required for Shipping Suite) Enterprise Payment Account (EPS) #:  
+> What software or plugin are you using to access the APIs (or a homegrown solution)? ZenCart USPS Shipping (RESTful) (<https://www.zen-cart.com/downloads.php?do=file&id=2395>)  
+
+Be honest with your answers. Estimate where you can and if you don't have tracking numbers (which you might not), don't worry about it. I have provided the answer to the question about API Prdouct because the module does need only this API product (it does not need Shipping Suite).

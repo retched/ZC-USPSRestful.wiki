@@ -37,7 +37,7 @@ Before you begin configuring the module, you will need USPS API credentials. (**
 4. Create an app by clicking on the "Developer Apps" tab on the next "USPS Developer Portal" page then finally click the "Add App" button.  
     - The name of the app can be whatever you'd like, but it's recommended that you name it after your site to keep track. (If you're installing this on behalf of someone else, put the client's storefront name.)
     - You do not need a callback URL for this module; it's not in use.
-    - Be sure to request "`Public Access`" or "`Public Access I`". **NOTE:** This API has a SMALL quota of requests, 60 per hour, and may be too small for some. If you end up getting error messages like `429 - Too many requests`, this is why. All this means is that you must [[request to have a higher quota rate|Requesting a higher quota threshold]].
+    - Be sure to request "`Public Access`" or "`Public Access I`". This will grant you a modest amount of API request calls. (10,000 per 24 hour period) If you end up getting error messages like `429 - Too many requests`, this is why. All this means is that you must [[request to have a higher quota rate|Requesting a higher quota threshold]].
 5. If all went well, you will see that a set of API credentials have been created for you. On this page, take down your Consumer Key and Secret. (Be careful with these and treat them like a password.) Copy these somewhere by clicking the clipboard and pasting it into a separate file or keep this tab open in your browser. (You will need these later.)
 6. At this point, begin activating your module per the instructions below.
 

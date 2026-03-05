@@ -15,8 +15,8 @@ This module replaces the WebTools API from USPS as that has been [shut down](htt
 
 ## Latest Version
 
-Version 1.8.4, released February 24, 2025
+Version 1.8.4, released February 24, 2026
 
 ## Getting started
 
-After downloading the ZIP file from one of the two repositories above, you can place it into the necessary directories and follow the instructions in the `README.md` file. Further instructions are on the [Getting Started](https://github.com/retched/ZC-USPSRestful/wiki/Getting%20Started) page as well as the `STOP_READ_ME_FIRST.md` file in the release ZIP file.
+After downloading the ZIP file from one of the two repositories above, you can place it into the necessary directories and follow the instructions in the `README.md` file. Further instructions are on the [Getting Started](https://github.com/retched/ZC-USPSRestful/wiki/Getting%20Started) page as well as the `README_1st.md` file in the release ZIP file.

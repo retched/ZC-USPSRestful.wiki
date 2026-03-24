@@ -1,7 +1,7 @@
 The USPS API defaults you to making no more than ~~60 requests per hour~~ 10,000 requests per day using the basic API credentials ("Public Support I" or "Public Support") that you have created. If you noticed that you are getting `429 - Too many requests` errors, you must request a higher threshold to overcome this.
 
 > ### Update about API quotas
-> The USPS has upgraded all API authorizations to have a cap of at least 10,000 requests per day. If you are still receiving `429 - Too Many Requests` errors after this, you're definitely going to have to explain why is that so and explain why. This guide is still relevant as to how to requisition more API requests. If you were pointed here from the module, it is safe to ignore that warning for now. (It will be removed in the next version.)
+> The USPS has upgraded all API keys to have a cap of about 10,000 requests per day. If you are still receiving `429 - Too Many Requests` errors after this, you're definitely going to have to explain why that is. This guide is still relevant as to how to requisition more API requests. If you were pointed here from the module during the 1.8.4 update, it is safe to ignore that warning for now. (It will be removed in the next version.)
 
 This process involves you sending in a service ticket to the [Email Us](https://emailus.usps.com/s/usps-APIs) page on the USPS Website. From there, make a request with the following details:
 

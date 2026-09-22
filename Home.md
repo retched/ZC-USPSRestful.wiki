@@ -15,7 +15,7 @@ This module replaces the WebTools API from USPS as that has been [shut down](htt
 
 ## Latest Version
 
-Version 1.8.4, released February 24, 2026
+Version 1.8.6, released September 22, 2026
 
 ## Getting started
 
